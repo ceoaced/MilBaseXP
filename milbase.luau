@@ -9,7 +9,7 @@ local TDS = loadstring(game:HttpGet("https://getaether.cc/loader.lua"))()
 
 TDS:Loadout("Gatling Gun", "Military Base", "Farm", "None", "None")
 TDS:Mode("Hardcore")
-
+TDS:GameInfo("Wretched Front", {})
 TDS:Place("Farm", 4.293886184692383, 1.3968095779418945, 46.216312408447266)
 TDS:Place("Farm", 1.608022689819336, 1.4115211963653564, 43.916080474853516)
 TDS:Place("Farm", 4.945843696594238, 1.4468739032745361, 42.73686599731445)
